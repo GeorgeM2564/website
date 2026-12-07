@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <href href="./quiz.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>ReLeaf Project Quiz </title>
+ <link href="./assets/favicon.ico" rel="icon" type="image/x-icon" sizes:"96x96">
+</head>
+<body>
+<style>
+* {
+	text-align: Center;
+	margin: 0;
+	padding: 0;
+	width: 120;
+}
+.quiz{
+	background-color: #bfdfff;
+	border-radius: 20px;
+	height: 160px;
+	margin: 20px;
+	padding: 20px;
+	object-fit: cover;
+	margin-bottom: 40px;
+}
+.results{
+	font-size:30px;
+}
+.h2{
+  background-color: #bfdfff;
+  height: 100;
+  margin: 40;
+  border-radius: 20px
+}
+button{
+  height: 60px;
+  width: 240px;
+  background-color: #bfdfff;
+}
+body{
+  height: 5000;
+  width: auto;
+}
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .header h1 { font-size: 2rem; }
+    .team-grid { grid-template-columns: repeat(2, 1fr);} 
+	display: flex;
+        flex-direction: column; /* Stacks boxes on top of each other */
+        align-items: center;
+}
+</style>
+
+<h2 class="h2">ReLeaf Project Quiz</h2>
+<h3>Test your knowledge earn rewards</h3>
+
+<form id="question">
+
+  <div class="quiz">
+    1. Γνωρίζετε πόσα δέντρα χάνονται κάθε χρόνο στην περιοχή μας από πυρκαγιές ή κοπή;<br>
+    <input type="radio" name="q1" value="a"> 15  Δισεκατομμύρια<br>
+    <input type="radio" name="q1" value="b"> 15 Εκατομμύρια<br>
+    <input type="radio" name="q1" value="c"> 15 Χιλιάδες<br>
+  </div>
+
+  <div class="quiz">2. Ανάγκες πόσων ανθρώπων εξυπηρετεί ετησίvς ένα δέντρο;<br>
+    <input type="radio" name="q2" value="a"> Κανενώς<br>
+    <input type="radio" name="q2" value="b"> 1 ατόμου<br>
+    <input type="radio" name="q2" value="c"> 2 ατόμων<br>
+  </div>
+
+  <div class="quiz">
+    3. Ποιο είναι το μεγαλύτερο όφελος της αναδάσωσης εκτός από το οξυγόνο;<br>
+    <input type="radio" name="q3" value="a"> Η προστασία του εδάφους<br>
+    <input type="radio" name="q3" value="b"> Η διατήρηση της βιοποικιλότητας<br>
+    <input type="radio" name="q3" value="c"> Και τα δύο<br>
+  </div>
+
+  <div class="quiz">
+    4. Πόσα χρόνια χρειάζεται ένα δάσος για να ανακάμψει πλήρως μετά από μια καταστροφή χωρίς ανθρώπινη παρέμβαση;<br>
+    <input type="radio" name="q4" value="a"> 10 χρόνια<br>
+    <input type="radio" name="q4" value="b"> 30 χρόνια<br>
+    <input type="radio" name="q4" value="c"> παραπάνω από 100 χρόνια<br>
+  </div>
+
+  <div class="quiz">
+    5. Ποια είναι η κατάλληλη εποχή για να ξεκινήσει η αναδάσωση σε μια καμένη περιοχή;<br>
+    <input type="radio" name="q5" value="a"> Χειμώνα<br>
+    <input type="radio" name="q5" value="b"> Καλοκαίρι<br>
+    <input type="radio" name="q5" value="c"> Άνοιξη<br>
+  </div>
+
+  <div class="quiz">
+    6.Μετά από μια πυρκαγιά, πόσα χρόνια χρειάζεται ένα δάσος για να αρχίσει να απορροφά ξανά σημαντικές ποσότητες CO2;<br>
+    <input type="radio" name="q6" value="a"> 5 χρόνια<br>
+    <input type="radio" name="q6" value="b"> 1 χρόνο<br>
+    <input type="radio" name="q6" value="c"> 10 χρόνια και πάνω<br>
+  </div>
+
+  <div class="quiz">
+    7.Γιατί δεν πρέπει να φυτεύουμε μόνο πεύκα σε μια αναδάσωση στην Κύπρο;<br>
+    <input type="radio" name="q7" value="a"> Διότι αυξάνεται ο κίνδυνος ασθενιών<br>
+    <input type="radio" name="q7" value="b">Μειώνεται η βιοποικιλότητα. <br>
+    <input type="radio" name="q7" value="c"> Και τα δύο<br>
+  </div>
+
+  <div class="quiz">
+    8. Πόσο καιρό πιστεύετε ότι επιβιώνουν οι σπόροι στο έδαφος μετά από μια μεγάλη πυρκαγιά;<br>
+    <input type="radio" name="q8" value="a"> εώς και δεκαετία <br>
+    <input type="radio" name="q8" value="b"> 2 μήνες<br>
+    <input type="radio" name="q8" value="c"> Μισό χρόνο<br>
+  </div>
+
+  <div class="quiz">
+    9. Πόσο νερό μπορεί να απορροφήσει ένα δάσος σε σχέση με μια καμένη έκταση κατά τη διάρκεια μιας καταιγίδας;<br>
+    <input type="radio" name="q9" value="a">Μέχρι 100 Λίτρα<br>
+    <input type="radio" name="q9" value="b"> 50 Λίτρα<br>
+    <input type="radio" name="q9" value="c"> 10 Λίτρα<br>
+  </div>
+
+  <div class="quiz">
+    10. Ποιός ειναι ο κύριος στόχος της Ευρωπαϊκής Επιτροπής Περιβάλλοντος <br>
+    <input type="radio" name="q10" value="a">Να γίνει η Ερυρώπη η πρώτη κλιματικά ουδέτερη ήπειρος έως το 2050.<br>
+    <input type="radio" name="q10" value="b"> Να αυξηθούν τα ηλεκτρικά αμάξια μέχρι το 2030<br>
+    <input type="radio" name="q10" value="c"> Να εμφανιστούν παραπάνω ακτιβιστές <br>
+  </div>
+
+  <button type="button" onclick="checkAnswers()">Submit</button>
+
+</form>
+
+<h2 id="result"></h2>
+
+<script>
+function checkAnswers() {
+  let answers = {
+    q1: "a",
+    q2: "c",
+    q3: "c",
+    q4: "c",
+    q5: "a",
+    q6: "c",
+    q7: "c",
+    q8: "a",
+    q9: "a",
+    q10: "a"
+  };
+
+  let score = 0;
+
+  for (let q in answers) {
+    // Παίρνουμε όλα τα radio buttons της ερώτησης
+    let options = document.getElementsByName(q);
+    let selected = document.querySelector('input[name="' + q + '"]:checked');
+
+    // Ελέγχουμε ποιο radio button έχει τη σωστή τιμή (value)
+    for (let i = 0; i < options.length; i++) {
+      if (options[i].value === answers[q]) {
+        // Πρασινίζουμε μόνο τη σωστή επιλογή (το κυκλάκι)
+        options[i].style.accentColor = "green";
+        options[i].style.outline = "2px solid green";
+        options[i].style.borderRadius = "50%";
+      }
+    }
+
+    if (selected && selected.value === answers[q]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    "You got " + score + " out of 10 correct!";
+}
+</script>
+</body>
+</html>

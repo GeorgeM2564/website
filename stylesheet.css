@@ -1,0 +1,185 @@
+/* Clean, Modern Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    
+}
+.hidden{color: #ffffff;}
+.idea{
+	background-color: #bfdfff;
+	border-radius: 20px;
+	height: auto;
+	margin: 20px;
+	padding: 20px;  
+	object-fit: cover;
+	margin-bottom: 40px;
+}
+.quiz{
+	background-color: #bfdfff;
+	border-radius: 20px;
+	height: 240px;
+	margin: 20px;
+	padding: 20px;
+	object-fit: cover;
+	margin-bottom: 40px;
+}
+.quiz button {
+  border-radius:20px; 
+  background-color: #f4f4f4;;
+
+}
+.research{
+	background-color: #bfdfff;
+	border-radius: 20px;
+	height: auto;
+	margin: 20px;
+	padding: 20px;
+	object-fit: cover;
+  margin-bottom: 40px;
+}
+  .quotes{
+	background-color: #bfdfff;
+	border-radius: 20px;
+	height: auto;
+	margin: 20px;
+	padding: 20px;
+	object-fit: cover;
+  margin-top: 60px;
+}
+
+.product{
+	background-color: #bfdfff;
+	margin: 20px;
+	height: auto;
+	padding: 20px;
+	border-radius: 20px;
+	margin-bottom: 40px;
+}
+.product img{
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.heading{
+	background-color: #bcdbfa;
+	border-radius: 20px;
+	top-margin: 20px;
+}
+body {
+    background-color: #ffffff;
+    /* Professional System Fonts (No Google Fonts = No Cookies) */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 80px 20px;
+	text-align:center;
+	height: auto;
+	width: auto;
+	<!--->background-image: url("./assets/bg.jpg")<--->
+}
+.project {
+	background-color: f4f4f4;
+	margin:12px:
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header Text */
+.header {
+    text-align: center;
+    margin-bottom: 60px;
+
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 15px;
+}
+
+.header p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Big Main Team Image */
+.main-team-box {
+    width: 360;
+    max-height: 800px;
+    margin-bottom: 20px;
+    background-color: f4f4f4;
+    border-radius:20px;
+}
+
+.main-team-box img {
+    width: auto;
+    height: 270;
+    border-radius: 20px;
+    object-fit: cover;
+    background-color: #ffffff; /* Placeholder color */
+}
+
+/* 5-Box Grid Layout */
+.team-grid {
+    display: grid;
+    /* This creates a flexible grid that fits 5 people across on desktop */
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    justify-content: center;
+}
+
+.member-card {
+    text-align: center;
+}
+
+.photo-box {
+    width: 200;
+    height: 260;
+    aspect-ratio: 1 / 1;
+    margin-left: 5px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #f4f4f4;
+}
+
+.photo-box img {
+    border-radius: 20px;
+    object-fit: cover;
+    /* Subtitle 'Hover' Effect for a pro touch */
+    transition: transform 0.3s ease;
+	height: 240px;
+	width: 160px;
+}
+
+.photo-box img:hover {
+    transform: scale(1.05);
+}
+
+.member-card h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.member-card span {
+    font-size: 0.9rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+.autism {
+  margin-top: 2000;
+}
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .header h1 { font-size: 2rem; }
+    .team-grid { grid-template-columns: repeat(2, 1fr);} 
+	display: flex;
+        flex-direction: column; /* Stacks boxes on top of each other */
+        align-items: center;
+}

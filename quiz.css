@@ -1,0 +1,18 @@
+* {
+	text-align: Center;
+	margin:0;
+	padding:0;
+}
+.quiz{
+	background-color: #bfdfff;
+	border-radius: 20px;
+	height: 120px;
+	margin: 20px;
+	padding: 20px;
+	object-fit: cover;
+	margin-bottom: 40px;
+}
+.results{
+	font-size:30px;
+
+}
